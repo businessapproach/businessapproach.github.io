@@ -1,0 +1,247 @@
+{
+ "slug": "ba-020-gaming-businesses",
+ "post_id": 20,
+ "title": "6 gaming businesses to start under $30",
+ "description": "Six legit gaming businesses you can start for under $30, with checked starter prices, what customers pay, and how to land your first 3 clients.",
+ "category": "tech",
+ "published": "2026-11-30",
+ "checked_on": "2026-11-22",
+ "image": "ba-020-gaming-businesses.jpg",
+ "image_alt": "Infographic: 6 gaming businesses to start under $30: Joy-Con repair ~$21, console dusting ~$28, game coaching free, cartridge care ~$4, screen guards ~$17, stream overlays free.",
+ "fb_post": "https://www.facebook.com/122191040042969717/posts/122193948230969717",
+ "ig_post": "https://www.instagram.com/p/DgS4GqEDUrk/",
+ "intro": [
+  "Lots of new consoles get unwrapped this season, and plenty of older ones are sitting in drawers with drifting controllers, dusty vents or games that won't load. If you're the person your family already hands the controller to when something breaks, you can turn that into a small business. Every idea below starts for under $30, and two of them are free.",
+  "Below are the six ideas from our post, with the exact item we priced, what customers pay where a reliable price guide exists, and the simplest way to land your first three clients. Where we couldn't find a trustworthy national price, we tell you how to check local rates instead of guessing. Practice on your own gear first, and always unplug a console before you open, clean or work on it."
+ ],
+ "ideas": [
+  {
+   "name": "Joy-Con Repair",
+   "price": "~$21",
+   "skill": "Moderate",
+   "first_job": "Fixing a drifting Joy-Con for a family member",
+   "what": "You replace worn analog sticks in Nintendo Switch Joy-Con controllers, the usual fix for \"drift\" (when a character keeps moving with nobody touching the stick). The job takes small screwdrivers, a steady hand and patience with tiny ribbon cables.",
+   "who": "you like taking things apart carefully, can follow a step-by-step repair guide, and don't rush fiddly work.",
+   "kit": [
+    {
+     "item": "AARONMEI 2-pack Joy-Con joystick repair kit with screwdrivers",
+     "price": "~$21",
+     "store": "Walmart",
+     "url": "https://www.walmart.com/ip/5245748375",
+     "amazon": "joy-con joystick replacement kit"
+    },
+    {
+     "item": "A free step-by-step repair guide (for example iFixit)",
+     "price": "Free",
+     "store": "iFixit",
+     "url": "https://www.ifixit.com/Device/Nintendo_Switch"
+    }
+   ],
+   "kit_note": "Practice on your own or a family member's controller before you take paid jobs. Keep screws sorted in a small dish or on a magnetic mat so nothing goes missing.",
+   "charge_fallback": "We couldn't find a reliable national cost guide for Joy-Con stick replacement. Check what local phone and game repair shops in your area charge per controller, and price your work below them while you build up reviews. Also tell customers to check Nintendo's own support site first: Nintendo has offered free drift repairs in some regions, and a free official fix may be the better deal for them.",
+   "first_customers": [
+    "Fix your own family's controllers first and film it; that video is your first ad (the post's pro tip).",
+    "Post the before-and-after video in local parent and buy-sell groups with a simple per-controller price.",
+    "Ask local game stores and phone repair shops if they'd send you the Joy-Con jobs they don't want to do."
+   ],
+   "watch_out": "Joy-Cons have a small lithium battery inside, so never pry near it with metal tools, and stop if a battery looks swollen. Opening a controller can affect a manufacturer's warranty, so tell customers that before you start. Agree in writing what happens if a controller has other damage you find once it's open."
+  },
+  {
+   "name": "Console Dusting",
+   "price": "~$28",
+   "skill": "Easy",
+   "first_job": "Cleaning the vents on a friend's older console",
+   "what": "You clean dust out of console vents and fans so they run cooler and quieter. Most jobs are an outside clean of the vents, ports and controllers, done at the customer's home or by drop-off.",
+   "who": "you're careful, tidy and happy doing a simple job well.",
+   "kit": [
+    {
+     "item": "MECO cordless electric air duster",
+     "price": "~$28",
+     "store": "Walmart",
+     "url": "https://www.walmart.com/ip/654715171",
+     "amazon": "cordless electric air duster"
+    },
+    {
+     "item": "Microfiber cloths",
+     "price": "price varies",
+     "store": "any store"
+    }
+   ],
+   "kit_note": "An electric duster means you don't keep buying cans of compressed air. Blow dust out of the vents, away from the console, and do it somewhere you can wipe up afterward.",
+   "charge_fallback": "We couldn't find a reliable national cost guide for console cleaning. Call or check the websites of local game and electronics repair shops to see what they charge for a console cleaning, and offer a simple outside-only clean for less while you build reviews.",
+   "first_customers": [
+    "Clean your own console and a friend's, and take before-and-after photos of the vents.",
+    "Offer a holiday bundle: clean the console plus all the controllers for one price.",
+    "Post in local parent groups right after the holidays, when new and old consoles are getting heavy use."
+   ],
+   "watch_out": "always unplug the console first, and don't open it up unless you know how; opening it can affect the warranty. Don't let the fan spin wildly from the air; hold it still gently with a plastic tool or cotton swab. Never use liquids inside the vents."
+  },
+  {
+   "name": "Game Coaching",
+   "price": "Free",
+   "skill": "Moderate",
+   "first_job": "Reviewing a friend's matches in a game you're good at",
+   "what": "You help players get better at a specific game by watching recordings of their matches and explaining what to change, or by coaching them live. Most coaches focus on one or two games they know really well.",
+   "who": "you're genuinely good at a popular game, explain things clearly, and stay patient with beginners.",
+   "kit": [
+    {
+     "item": "OBS Studio to record and review matches",
+     "price": "Free",
+     "store": "OBS Project",
+     "url": "https://obsproject.com"
+    }
+   ],
+   "kit_note": "OBS Studio is free and open source software for video recording and live streaming. Recording your own matches with commentary is a great way to show customers how you coach.",
+   "charge_fallback": "We couldn't find a reliable national cost guide for video game coaching; rates depend a lot on the game and the coach's rank. Look at what other coaches for the same game charge on the coaching sites and community servers players actually use, and start below the experienced coaches until you have reviews.",
+   "first_customers": [
+    "Offer free match reviews to two or three friends in exchange for honest feedback you can quote.",
+    "Post a short clip of one of your reviews (with the player's OK) in the game's community groups where self-promotion is allowed.",
+    "Offer parents a simple package of a few sessions for a kid who wants to improve at a game they already play."
+   ],
+   "watch_out": "if you coach minors, talk with the parent first, agree on where and when sessions happen, and keep them where a parent can see or hear. Never ask for anyone's account login or password, and never promise rank-ups; nobody can guarantee them."
+  },
+  {
+   "name": "Cartridge Care",
+   "price": "~$4",
+   "skill": "Easy",
+   "first_job": "Cleaning a stack of old game cartridges for a relative",
+   "what": "You clean dirty contacts on game cartridges so older games load again, using isopropyl alcohol and cotton swabs. It's a natural add-on for collectors, used game sellers and families with a box of old games.",
+   "who": "you like retro games, are patient with small details, and work neatly.",
+   "kit": [
+    {
+     "item": "Equate 91% isopropyl alcohol, 32 oz",
+     "price": "~$4",
+     "store": "Walmart",
+     "url": "https://www.walmart.com/ip/276040459",
+     "amazon": "91% isopropyl alcohol"
+    },
+    {
+     "item": "Cotton swabs",
+     "price": "price varies",
+     "store": "any store"
+    }
+   ],
+   "kit_note": "Use a lightly dampened swab, not a soaked one, and let the contacts dry completely before the cartridge goes back in a console.",
+   "charge_fallback": "We couldn't find a reliable national cost guide for cartridge cleaning. Check what local retro game stores charge for cleaning or testing games, and consider pricing per game or per box. Many people pair this with console dusting or reselling.",
+   "first_customers": [
+    "Clean a box of old games for a relative and post a short video of a game that wouldn't load now working.",
+    "Ask local retro game shops and flea market sellers if they'd pay you to clean and test their stock.",
+    "Offer a per-box price in local collector and buy-sell groups."
+   ],
+   "watch_out": "isopropyl alcohol is flammable, so use it in a ventilated room away from heat and flames, and store it away from young children. Never clean a cartridge while it's in a powered console. Don't scrape contacts with metal tools."
+  },
+  {
+   "name": "Screen Guards",
+   "price": "~$17",
+   "skill": "Easy",
+   "first_job": "Putting a screen protector on a new Switch at a family gathering",
+   "what": "You install tempered glass screen protectors on handheld consoles so they go on straight with no bubbles or dust. Many people buy a protector and then never put it on because they're worried about messing it up.",
+   "who": "you have steady hands, work slowly, and like making things look perfect.",
+   "kit": [
+    {
+     "item": "amFilm Switch OLED tempered glass, 2-pack",
+     "price": "~$17",
+     "store": "Walmart",
+     "url": "https://www.walmart.com/ip/551772229",
+     "amazon": "switch oled tempered glass screen protector"
+    }
+   ],
+   "kit_note": "Make sure the protector matches the exact model (Switch, Switch OLED or Switch Lite). Install in a clean, still room, like a bathroom after a hot shower, to cut down on dust.",
+   "charge_fallback": "We couldn't find a reliable national cost guide for screen protector installation. Check what local phone repair shops charge to install a protector, and offer install-only or install-plus-protector prices. Many customers already own the protector and just want it put on well.",
+   "first_customers": [
+    "Offer to put protectors on family and friends' new consoles over the holidays.",
+    "Post a short video of a bubble-free install in local parent groups with a simple price.",
+    "Pair it with console dusting as a \"new console setup\" bundle."
+   ],
+   "watch_out": "tempered glass can crack and leave sharp edges, so handle it by the edges and throw away any broken pieces safely. Agree up front who pays if a protector gets dust under it and has to be replaced."
+  },
+  {
+   "name": "Stream Overlays",
+   "price": "Free",
+   "skill": "Easy–moderate",
+   "first_job": "A starting-soon screen and logo for a friend who streams",
+   "what": "You design the graphics streamers use: logos, starting-soon and be-right-back screens, webcam frames and panels. Most new streamers want a simple matching set in their colors.",
+   "who": "you have a good eye for design, already watch streams, and enjoy making things look polished.",
+   "kit": [
+    {
+     "item": "Canva free plan for logos and stream screens",
+     "price": "Free",
+     "store": "Canva",
+     "url": "https://www.canva.com/pro/"
+    }
+   ],
+   "kit_note": "Canva says it is always free to use for everyone. Check the license on any template, font or image you use before selling a design to a customer.",
+   "charge": {
+    "text": "Stream overlays are a kind of graphic design. Thumbtack says **logo design services cost $150-$484** on average in the U.S., and the **average hourly rate for logo designers is $40-$55 per hour**. As a beginner with simple templates, expect to charge less until you have a portfolio.",
+    "source": "Thumbtack",
+    "url": "https://www.thumbtack.com/p/graphic-design-prices"
+   },
+   "first_customers": [
+    "Make a free matching set (logo plus starting-soon screen) for a friend who streams, and ask for a shout-out on stream.",
+    "Build three sample sets in different styles to show as your portfolio.",
+    "Offer small streamers in community groups a simple starter package with a fixed number of revisions."
+   ],
+   "watch_out": "only use fonts, images and characters you made yourself or have the rights to; copying game art or logos can get a streamer's content taken down. Agree on the number of revisions before you start, and never ask for a customer's streaming account login; send them the files instead."
+  }
+ ],
+ "getting_started": [
+  "**Check local rules.** Search \"[your city] business license\" to see whether you need one for a home-based business. Rules vary by city and state.",
+  "**Pick one idea.** Choose the one that matches what you're already good at, and get a few good reviews before adding a second.",
+  "**Practice on your own gear.** Fix, clean or design for yourself and your family first, and photograph or film the results for your portfolio.",
+  "**Put it in writing.** Confirm the job, the price and what happens if something else is wrong in a text or email before every job.",
+  "**Track every dollar.** Side income is taxable, so keep a simple record of what you earn and spend, and set some aside."
+ ],
+ "tip": "Fix **your own family's controllers first and film it**. That video is your first ad.",
+ "faq": [
+  {
+   "q": "Which of these is cheapest to start?",
+   "a": "Game coaching and stream overlays are free with OBS Studio and Canva's free plan. Cartridge care starts at about $4 for a bottle of 91% isopropyl alcohol."
+  },
+  {
+   "q": "Do I need a business license?",
+   "a": "It depends on your city and state. Many places require a general business license for paid services, even part-time. Search your city's website or call the clerk's office before you start."
+  },
+  {
+   "q": "How much can I make?",
+   "a": "We don't promise earnings. Where we show prices, they're what customers typically pay professionals, from published guides. As a beginner, expect to charge less until you have reviews and samples of your work."
+  },
+  {
+   "q": "Will opening a controller or console void the warranty?",
+   "a": "It can. Tell customers before you open anything, and suggest they check the manufacturer's support site first if their device is new or still under warranty, since an official repair may be free."
+  },
+  {
+   "q": "Can teens do these?",
+   "a": "Yes, console dusting, cartridge care, screen guards and stream overlays work well for teens with a parent's OK, starting with family and friends. Check your state's rules for working minors, and have a parent involved when coaching or meeting customers."
+  }
+ ],
+ "sources": [
+  {
+   "label": "AARONMEI 2-pack Joy-Con joystick repair kit with screwdrivers, $21.00, Walmart #5245748375",
+   "url": "https://www.walmart.com/ip/5245748375"
+  },
+  {
+   "label": "MECO cordless electric air duster, $27.99, Walmart #654715171",
+   "url": "https://www.walmart.com/ip/654715171"
+  },
+  {
+   "label": "OBS Studio: free and open source software for video recording and live streaming",
+   "url": "https://obsproject.com"
+  },
+  {
+   "label": "Equate 91% isopropyl alcohol 32 oz, $3.50, Walmart #276040459",
+   "url": "https://www.walmart.com/ip/276040459"
+  },
+  {
+   "label": "amFilm Switch OLED tempered glass 2-pack, $16.99, Walmart #551772229",
+   "url": "https://www.walmart.com/ip/551772229"
+  },
+  {
+   "label": "Canva: \"Canva is always free to use for everyone\"",
+   "url": "https://www.canva.com/pro/"
+  },
+  {
+   "label": "Thumbtack: How much does a graphic designer cost? (logo design $150-$484, logo designers $40-$55/hr; updated Oct 28, 2026)",
+   "url": "https://www.thumbtack.com/p/graphic-design-prices"
+  }
+ ]
+}
