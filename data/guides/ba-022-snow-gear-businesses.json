@@ -1,0 +1,263 @@
+{
+ "slug": "ba-022-snow-gear-businesses",
+ "post_id": 22,
+ "title": "6 snow-gear businesses to start under $75",
+ "description": "Six legit snow-gear businesses you can start for under $75, with checked starter prices, what customers pay, and how to land your first 3 customers.",
+ "category": "seasonal",
+ "published": "2026-12-02",
+ "checked_on": "2026-11-22",
+ "image": "ba-022-snow-gear-businesses.jpg",
+ "image_alt": "Infographic: 6 snow-gear businesses to start under $75: ski waxing ~$75, skate touch-ups ~$20, jacket patching ~$7, snowblower prep ~$5, coat washing ~$12, coat proofing ~$16.",
+ "fb_post": "https://www.facebook.com/122191040042969717/posts/122194242896969717",
+ "ig_post": "https://www.instagram.com/p/DgYBtCYjy9x/",
+ "intro": [
+  "Ski and skate season is starting, and a lot of winter gear comes out of the closet needing a little care first. Skis need wax, skates need their edges cleaned up, puffers have rips, snowblowers won't start and rain shells have stopped beading water. Each idea below starts with one tool or product, and the cheapest, snowblower prep, starts with a new spark plug of about $5.",
+  "Below are the six ideas from our post, with the exact item we priced, what customers pay where we found a reliable published price, and the simplest way to land your first three customers. Where no reliable price guide exists, we show you how to check local prices instead of guessing. Read the safety notes too: hot irons, sharp edges, engines and gasoline all need care."
+ ],
+ "ideas": [
+  {
+   "name": "Ski Waxing",
+   "price": "~$75",
+   "skill": "Easy–moderate",
+   "first_job": "Hot waxing a friend's skis or snowboard before their first trip",
+   "what": "You hot wax skis and snowboards so they glide well and the bases stay protected. You melt wax onto the base with a waxing iron, let it cool, then scrape and brush it smooth. Many skiers want a wax every few days on the snow.",
+   "who": "you ski or ride yourself, like hands-on work, and can be patient with a scraper and brush.",
+   "kit": [
+    {
+     "item": "mountainFLOW Eco-Wax kit with iron, scraper and all-temp wax",
+     "price": "~$75",
+     "store": "Walmart",
+     "url": "https://www.walmart.com/ip/339438964",
+     "amazon": "ski wax kit with iron"
+    },
+    {
+     "item": "Sturdy table or vises to hold the ski or board",
+     "price": "price varies",
+     "store": "any hardware store"
+    }
+   ],
+   "kit_note": "Use a waxing iron, not a clothes iron, and keep it at the wax maker's recommended temperature. If the wax smokes, the iron is too hot.",
+   "charge": {
+    "text": "Shop prices vary by location. As one example, the REI ski and snowboard shop in Chico, California lists a **hot wax at $32 for members and $40 for non-members**, and a **full tune with hot wax at $80 for members and $100 for non-members**. Check what shops near you charge, and price a beginner's hand wax below them.",
+    "source": "REI Chico Ski & Snowboard Services",
+    "url": "https://www.rei.com/stores/chico/ski-snowboard-shop"
+   },
+   "first_customers": [
+    "Wax the skis and boards of friends and family before their first trip, and ask them to tell their ski group.",
+    "Post in local ski club, school ski team and neighborhood groups with a simple price and pickup times.",
+    "Offer our pro tip from the post: Friday drop-off, Saturday return, so skiers never miss a weekend."
+   ],
+   "watch_out": "the iron and melted wax can burn you, so keep children and pets away and never leave the iron on unattended. Wax in a ventilated space, and don't let the wax smoke. Edges are sharp, so wear gloves when handling skis. Leave base repairs, edge grinding and binding adjustments to a trained shop; bindings affect safety and need a certified technician."
+  },
+  {
+   "name": "Skate Touch-Ups",
+   "price": "~$20",
+   "skill": "Easy",
+   "first_job": "Cleaning up the edges on a hockey player's skates between sharpenings",
+   "what": "You use a handheld re-edger to clean up and touch up the edges of ice skate blades between full shop sharpenings, and you can dry and wipe blades and check for loose rivets while you're at it. It's a small, quick service that hockey families and rec skaters appreciate.",
+   "who": "you skate or play hockey yourself, or you spend a lot of time at a rink with your kids.",
+   "kit": [
+    {
+     "item": "A&R Re-Edger skate blade tool",
+     "price": "~$20",
+     "store": "Ice Warehouse",
+     "url": "https://www.icewarehouse.com/The_Re-Edger/descpage-EDGE.html",
+     "amazon": "skate blade re-edger"
+    },
+    {
+     "item": "Soft towel and blade guards",
+     "price": "price varies",
+     "store": "any sporting goods store"
+    }
+   ],
+   "kit_note": "A re-edger touches up edges between sharpenings; it doesn't replace a full sharpening on a machine. Be honest with customers about that.",
+   "charge_fallback": "There's no national price guide for between-sharpening touch-ups. Check what your local rink's pro shop charges for a full sharpening, and price your quick touch-up well below that, since it's a smaller job. A per-pair price, with a small discount for a whole team, keeps things simple.",
+   "first_customers": [
+    "Offer touch-ups to families on your child's hockey or figure skating team.",
+    "Ask a youth hockey coach if you can set up a table before practices once a week.",
+    "Post in local hockey parent and community groups with a simple per-pair price."
+   ],
+   "watch_out": "skate blades are very sharp, so wear cut-resistant gloves and keep fingers out of the blade's path. Figure skates have toe picks and special profiles, so stick to hockey and rec skates unless you know what you're doing. If a blade is chipped, bent or badly dull, send the customer to a pro shop."
+  },
+  {
+   "name": "Jacket Patching",
+   "price": "~$7",
+   "skill": "Easy",
+   "first_job": "Patching a torn puffer jacket for a friend",
+   "what": "You patch rips, holes and snags in puffer jackets, ski pants, rain shells and tents with peel-and-stick repair tape. Down jackets that leak feathers through a small tear are the most common job.",
+   "who": "you're neat, patient and like small fix-it jobs that make people's gear last longer.",
+   "kit": [
+    {
+     "item": "Gear Aid Tenacious Tape repair tape (clear)",
+     "price": "~$7",
+     "store": "REI",
+     "url": "https://www.rei.com/product/783045",
+     "amazon": "tenacious tape repair tape"
+    },
+    {
+     "item": "Small sharp scissors and rubbing alcohol wipes",
+     "price": "price varies",
+     "store": "any pharmacy"
+    }
+   ],
+   "kit_note": "Clean the area with rubbing alcohol and let it dry, cut the patch with rounded corners, and press it down firmly from the center out so it lasts.",
+   "charge_fallback": "There's no national price guide for gear repair patches. Call two or three local tailors or outdoor shops and ask what they charge to patch a small tear in a jacket, then price yours below that, since tape patches are quicker than sewn repairs. Charge per patch, with a little more for large tears.",
+   "first_customers": [
+    "Patch a few jackets in your own family and post before-and-after photos in local community groups.",
+    "Offer patching at a school, scout troop or ski club gear swap.",
+    "Ask a local thrift or consignment shop if they'd like torn jackets patched before they go on sale."
+   ],
+   "watch_out": "tape patches are a quick fix, not invisible mending, so show customers a photo of a finished patch before you start. Don't patch over a broken zipper or a big structural tear; send those to a tailor. Keep scissors away from young children."
+  },
+  {
+   "name": "Snowblower Prep",
+   "price": "~$5",
+   "skill": "Moderate",
+   "first_job": "Getting a neighbor's snowblower ready before the first storm",
+   "what": "You get snowblowers ready for winter: a fresh spark plug, checking the oil, clearing old gas, and making sure the machine starts before the first snowfall. Many owners forget until the morning they need it.",
+   "who": "you're handy with small engines, have basic hand tools, and don't mind working outside in the cold.",
+   "kit": [
+    {
+     "item": "Champion RJ19LM small engine spark plug",
+     "price": "~$5",
+     "store": "Walmart",
+     "url": "https://www.walmart.com/ip/47432955",
+     "amazon": "champion rj19lm spark plug"
+    },
+    {
+     "item": "Spark plug socket and fresh engine oil",
+     "price": "price varies",
+     "store": "any hardware store"
+    }
+   ],
+   "kit_note": "The post's ~$5 is one new spark plug per machine. Always check the owner's manual for the correct plug and oil, because not every snowblower uses the same ones.",
+   "charge_fallback": "We didn't find a reliable national price guide for snowblower tune-ups. Call a few local small-engine repair shops and ask what they charge for a basic snowblower tune-up, then price your simpler prep service below that. Charge for parts like spark plugs and oil separately, and agree on the price before you start.",
+   "first_customers": [
+    "Offer pre-season prep to neighbors on your street before the first forecast snow.",
+    "Post in local community and neighborhood groups with a simple flat price plus parts.",
+    "Ask happy customers to tell neighbors, since snowblower owners tend to live near each other."
+   ],
+   "watch_out": "always turn the engine off, let it cool, and disconnect the spark plug wire before working on the machine. Never put your hands in the chute or auger, even when the engine is off. Gasoline is flammable: work outside, away from flames and heaters, and use approved containers. Leave carburetor rebuilds, belts and major engine repairs to a licensed small-engine shop."
+  },
+  {
+   "name": "Coat Washing",
+   "price": "~$12",
+   "skill": "Easy",
+   "first_job": "Washing a friend's ski jacket at the start of the season",
+   "what": "You wash ski jackets, snow pants and rain shells with a cleaner made for technical outerwear, which removes dirt and old detergent without stripping the fabric's coating. Many people never wash these jackets because they're nervous about ruining them.",
+   "who": "you're careful, follow instructions closely, and have access to a front-loading washer.",
+   "kit": [
+    {
+     "item": "Nikwax Tech Wash, 10 oz",
+     "price": "~$12",
+     "store": "REI",
+     "url": "https://www.rei.com/product/724687",
+     "amazon": "nikwax tech wash"
+    },
+    {
+     "item": "Garment bags and hangers for returns",
+     "price": "price varies",
+     "store": "any discount store"
+    }
+   ],
+   "kit_note": "Clean the soap tray of regular detergent first, and follow both the product directions and each jacket's care label. Down-filled jackets need a cleaner made for down.",
+   "charge_fallback": "There's no national price guide for technical outerwear washing. Ask local dry cleaners and outdoor shops what they charge to clean a ski jacket, then price yours in a fair range below them. Offer a small discount for a jacket and pants together.",
+   "first_customers": [
+    "Wash your own family's ski jackets and share the results with friends who ski.",
+    "Team up with a ski waxer or ski club and offer gear washing on the same Friday drop-off, Saturday return schedule.",
+    "Post in local ski, hiking and parent groups at the start of the season."
+   ],
+   "watch_out": "always read the care label first, and skip anything marked dry clean only or leather. Check pockets before washing. Don't use fabric softener or bleach on technical gear. Agree in writing that you'll follow the care label, so there's no confusion if an old jacket was already worn out."
+  },
+  {
+   "name": "Coat Proofing",
+   "price": "~$16",
+   "skill": "Easy",
+   "first_job": "Restoring water beading on a friend's rain shell",
+   "what": "You restore the water-repellent finish on ski jackets and rain shells so water beads up and rolls off again. It's a natural add-on after a wash, using a wash-in product in the washing machine.",
+   "who": "you already offer coat washing, or you like simple jobs with clear before-and-after results.",
+   "kit": [
+    {
+     "item": "Nikwax TX.Direct Wash-In, 10 oz",
+     "price": "~$16",
+     "store": "REI",
+     "url": "https://www.rei.com/product/724690",
+     "amazon": "nikwax tx direct wash in"
+    },
+    {
+     "item": "Spray bottle of water to show the beading test",
+     "price": "price varies",
+     "store": "any discount store"
+    }
+   ],
+   "kit_note": "Wash the jacket first with a technical cleaner, then proof it. A quick spray of water before and after makes a great photo to show customers.",
+   "charge_fallback": "There's no national price guide for re-proofing outerwear. Ask local outdoor shops and dry cleaners what they charge to re-waterproof a jacket, then price yours fairly below them. Most customers will want it bundled with a wash, so offer a wash-and-proof price.",
+   "first_customers": [
+    "Bundle it with coat washing and show before-and-after beading photos.",
+    "Offer it to local hiking and running groups before the rainy or snowy season.",
+    "Ask happy customers for a short review and a referral to one friend."
+   ],
+   "watch_out": "proofing can't fix a worn-out membrane, torn seams or leaking zippers, so don't promise a jacket will be fully waterproof again. Follow the product directions and care labels, and store products away from children."
+  }
+ ],
+ "getting_started": [
+  "**Check local rules.** Search \"[your city] business license\" to see whether you need one for a home-based service. Rules vary by city and state.",
+  "**Pick one idea.** Start with the one that matches gear you already use, like ski waxing if you ski or snowblower prep if you're handy with engines, and add a second later.",
+  "**Put it in writing.** Before each job, text or email the customer what you'll do, the price and the pickup and return times. Take a quick photo of each item when you receive it.",
+  "**Label everything.** Tag every ski, skate and jacket with the owner's name so nothing gets mixed up on a busy weekend.",
+  "**Track every dollar.** Keep receipts for supplies; side income is taxable, so set some aside."
+ ],
+ "tip": "Offer **Friday drop-off, Saturday return** so skiers never miss a weekend.",
+ "faq": [
+  {
+   "q": "Which of these is cheapest to start?",
+   "a": "Snowblower prep, at about $5 for a new small-engine spark plug per machine. Jacket patching is next at about $7 for a roll of repair tape."
+  },
+  {
+   "q": "Do I need a business license?",
+   "a": "It depends on your city and state. Many places require a general business license for paid services, even part-time ones from home. Check your city's website or call the clerk's office before you start."
+  },
+  {
+   "q": "How much can I make?",
+   "a": "We don't promise earnings. Where we show prices, they're what customers pay published shops. As a beginner, expect to charge less until you have reviews, and remember this work is seasonal."
+  },
+  {
+   "q": "Can I combine a few of these?",
+   "a": "Yes. Coat washing and coat proofing go naturally together, and ski waxing and jacket patching suit the same customers. A Friday drop-off, Saturday return schedule works for all of them."
+  },
+  {
+   "q": "Can teens do these?",
+   "a": "Jacket patching, coat washing and coat proofing can work for teens with a parent's OK. Hot waxing needs adult supervision because of the hot iron, and snowblower prep should be done by an adult. Check your state's rules for working minors."
+  }
+ ],
+ "sources": [
+  {
+   "label": "mountainFLOW Eco-Wax kit with iron, scraper and all-temp wax, $74.95, Walmart #339438964",
+   "url": "https://www.walmart.com/ip/339438964"
+  },
+  {
+   "label": "A&R Re-Edger skate blade tool, $19.99, Ice Warehouse",
+   "url": "https://www.icewarehouse.com/The_Re-Edger/descpage-EDGE.html"
+  },
+  {
+   "label": "Gear Aid Tenacious Tape repair tape (clear), $6.95, REI #783045",
+   "url": "https://www.rei.com/product/783045"
+  },
+  {
+   "label": "Champion RJ19LM small engine spark plug, $5.20, Walmart #47432955",
+   "url": "https://www.walmart.com/ip/47432955"
+  },
+  {
+   "label": "Nikwax Tech Wash 10 oz, $11.50, REI #724687",
+   "url": "https://www.rei.com/product/724687"
+  },
+  {
+   "label": "Nikwax TX.Direct Wash-In 10 oz, $15.95, REI #724690",
+   "url": "https://www.rei.com/product/724690"
+  },
+  {
+   "label": "REI Chico Ski & Snowboard Services (hot wax and tune prices)",
+   "url": "https://www.rei.com/stores/chico/ski-snowboard-shop"
+  }
+ ]
+}
