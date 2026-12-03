@@ -1,0 +1,264 @@
+{
+ "slug": "ba-023-audio-businesses",
+ "post_id": 23,
+ "title": "6 audio businesses to start under $40",
+ "description": "Six legit audio businesses you can start for under $40, with checked starter prices, what customers pay, and how to land your first 3 customers.",
+ "category": "digital",
+ "published": "2026-12-03",
+ "checked_on": "2026-11-22",
+ "image": "ba-023-audio-businesses.jpg",
+ "image_alt": "Infographic: 6 audio businesses to start under $40: voiceovers ~$40, phone greetings ~$26, podcast editing free, transcription ~$15, narration ~$16, podcast launches free.",
+ "fb_post": "https://www.facebook.com/122191040042969717/posts/122194381544969717",
+ "ig_post": "https://www.instagram.com/p/Dgamb8WmvZw/",
+ "intro": [
+  "Small businesses and podcasters are planning new-year launches right now, and a lot of them need clear audio: a friendly voicemail greeting, a voiceover for a short video, a cleaned-up podcast episode or a written transcript. If you have a good voice, a good ear or a lot of patience, one of these ideas can fit around a day job. Two of them start free, and the most expensive starts with a USB mic kit of about $40.",
+  "Below are the six ideas from our post, with the exact item we priced, what customers pay where we found a reliable published price, and the simplest way to land your first three customers. Where no reliable price guide exists, we show you how to check real prices instead of guessing. None of this is a get-rich-quick plan; expect to build slowly with a few good samples and honest reviews."
+ ],
+ "ideas": [
+  {
+   "name": "Voiceovers",
+   "price": "~$40",
+   "skill": "Moderate",
+   "first_job": "A 30-second voiceover for a local business's promo video",
+   "what": "You record clear, natural-sounding voice tracks for explainer videos, social media ads, training videos and online courses. Clients send a script, you record it in a quiet room, clean up the audio and send back a finished file, usually with one round of changes included.",
+   "who": "people often compliment your voice, you read aloud smoothly, and you don't mind doing take after take until it sounds right.",
+   "kit": [
+    {
+     "item": "FIFINE T669 Pro USB mic kit with boom arm",
+     "price": "~$40",
+     "store": "Walmart",
+     "url": "https://www.walmart.com/ip/20101418906",
+     "amazon": "USB condenser microphone kit with boom arm"
+    },
+    {
+     "item": "Audacity to record and clean up your takes",
+     "price": "Free",
+     "store": "Audacity",
+     "url": "https://www.audacityteam.org"
+    }
+   ],
+   "kit_note": "Record in the quietest, most padded spot you have, like a closet full of clothes. Soft surfaces cut echo far more than any software can.",
+   "charge_fallback": "Voiceover pay depends mostly on how the recording will be used (a local web video pays very differently from a national TV ad) and on its length, and we didn't find one reliable published price guide. Look at what beginner and mid-level voice actors charge for similar short, non-broadcast jobs on the marketplaces where you plan to list, and start at the lower end until you have reviews.",
+   "first_customers": [
+    "Record a 60-second demo with three short reads (a friendly ad, a calm explainer and a phone greeting) and pin it to the top of your profile, as our post's pro tip says.",
+    "Offer a discounted voiceover to two or three local businesses that post videos on social media without any narration.",
+    "Ask every happy client for a short review and permission to list them as a past client."
+   ],
+   "watch_out": "agree in writing where the recording will be used and for how long before you quote; broadcast and paid-ad use usually costs more. Never record scripts that make claims you know are false, and don't imitate a celebrity's voice for ads."
+  },
+  {
+   "name": "Phone Greetings",
+   "price": "~$26",
+   "skill": "Easy",
+   "first_job": "A new voicemail greeting for a friend's small business",
+   "what": "You write and record professional voicemail greetings, after-hours messages and simple on-hold or menu prompts (\"press 1 for appointments\") for small businesses. Many owners still use a rushed greeting they recorded on their own phone years ago.",
+   "who": "you speak clearly and warmly, and you're good at writing short, simple messages.",
+   "kit": [
+    {
+     "item": "Nady pop filter for crisp, pop-free recordings",
+     "price": "~$26",
+     "store": "Walmart",
+     "url": "https://www.walmart.com/ip/12457594",
+     "amazon": "microphone pop filter"
+    },
+    {
+     "item": "A microphone (the voiceover mic kit above, or a decent headset mic you already own)",
+     "price": "price varies",
+     "store": "any electronics store"
+    }
+   ],
+   "kit_note": "Ask which phone system the business uses before you record; many need a specific file type, like a WAV or MP3 file at a set quality, and you can export either from Audacity.",
+   "charge_fallback": "We didn't find a reliable national price guide for small-business phone greetings. Check what other voice actors charge for a short voicemail or on-hold recording on the marketplace where you plan to list, and offer a simple package price, like a set number of greetings with one round of changes.",
+   "first_customers": [
+    "Call a few local businesses after hours, note which ones have unclear or outdated greetings, and offer each a free short sample written for their business.",
+    "Offer a bundle: a main greeting, an after-hours message and a holiday-closure message, so the owner is set for the year.",
+    "Ask happy clients to mention you to the other businesses in their building or plaza."
+   ],
+   "watch_out": "get the business's hours, address and phone menu options in writing and have the owner approve the script before you record, so you don't have to redo it. Keep each client's details private."
+  },
+  {
+   "name": "Podcast Editing",
+   "price": "Free",
+   "skill": "Moderate",
+   "first_job": "Cleaning up one episode for a friend's or local group's podcast",
+   "what": "You take raw podcast recordings and make them easy to listen to: cutting long pauses, mistakes and background noise, evening out the volume between speakers, and adding the intro and outro music. Many podcasters want this every week, which makes it steady repeat work.",
+   "who": "you have a good ear, like detail work, and are happy sitting with headphones for an hour or two at a time.",
+   "kit": [
+    {
+     "item": "Audacity, the free audio editor",
+     "price": "Free",
+     "store": "Audacity",
+     "url": "https://www.audacityteam.org"
+    },
+    {
+     "item": "Closed headphones so you can hear small noises",
+     "price": "price varies",
+     "store": "any electronics store"
+    }
+   ],
+   "kit_note": "Audacity's makers say it \"has always been and will always remain free for everyone.\" Learn its noise reduction, compressor and normalize tools first; they cover most podcast clean-up.",
+   "charge_fallback": "We didn't find a reliable national price guide for podcast editing; published rates come mostly from companies selling editing services. A per-episode price based on episode length is easiest for podcasters to understand. Check what editors on the freelance sites you'd use charge for the same episode length, and start below them until you have samples and reviews.",
+   "first_customers": [
+    "Edit one episode free for a local podcast (a church, school, club or small business show) and ask for a review.",
+    "Make a short before-and-after clip of your edit, with the host's permission, to show new clients.",
+    "Offer a monthly price for weekly episodes so podcasters can budget for you."
+   ],
+   "watch_out": "only use intro music and sound effects the podcaster has the rights to; copyrighted songs can get an episode taken down. Agree on turnaround time and how many rounds of changes are included before you start."
+  },
+  {
+   "name": "Transcription",
+   "price": "~$15",
+   "skill": "Easy–moderate",
+   "first_job": "Typing up a podcast episode or interview for a local creator",
+   "what": "You listen to recordings, such as interviews, podcasts, meetings and lectures, and type them up as accurate, readable text. Podcasters use transcripts for show notes and captions, and researchers and writers use them to quote people correctly.",
+   "who": "you type fast and accurately, have good spelling, and can stay focused through long recordings.",
+   "kit": [
+    {
+     "item": "Sony MDR-ZX110 on-ear headphones for clear playback",
+     "price": "~$15",
+     "store": "Walmart",
+     "url": "https://www.walmart.com/ip/39443659",
+     "amazon": "Sony MDR-ZX110 headphones"
+    },
+    {
+     "item": "Google Docs or any word processor",
+     "price": "Free",
+     "store": "Google",
+     "url": "https://docs.google.com"
+    }
+   ],
+   "kit_note": "Agree on the style before you start: clean (filler words like \"um\" removed) or verbatim (every word), and whether the client wants speaker names and timestamps.",
+   "charge": {
+    "text": "Thumbtack's transcription price guide says customers can expect to pay **75 cents to $1.50 per audio minute**, and that some transcriptionists bill hourly instead, at **$15 to $30 an hour**. Rush jobs, poor audio, verbatim text and timestamps can cost more.",
+    "source": "Thumbtack",
+    "url": "https://www.thumbtack.com/p/transcription-rates"
+   },
+   "first_customers": [
+    "Offer a discounted transcript to a few local podcasters for their show notes, and ask for a review in return.",
+    "Tell graduate students, journalists and researchers you know that you type up interviews.",
+    "Post a short sample transcript (from a public recording) so clients can see your formatting."
+   ],
+   "watch_out": "recordings may contain private or sensitive information, so keep files secure, don't share them and delete them when the job is done. Legal and medical transcription usually needs special training and rules, so stick to general work unless you're qualified. If you use automatic transcription software to help, always check every line yourself."
+  },
+  {
+   "name": "Narration",
+   "price": "~$16",
+   "skill": "Moderate–advanced",
+   "first_job": "Narrating a short story or a chapter sample for an indie author",
+   "what": "You narrate books, long articles and online course lessons, reading for hours while keeping the same steady tone and character voices. Audiobook work is often found through platforms like ACX, where authors and publishers post titles and narrators audition.",
+   "who": "you love reading aloud, have stamina, and can stay consistent across many hours of recording and editing.",
+   "kit": [
+    {
+     "item": "Bookishbunny 12-pack acoustic foam panels to quiet a closet booth",
+     "price": "~$16",
+     "store": "Walmart",
+     "url": "https://www.walmart.com/ip/512943907",
+     "amazon": "acoustic foam panels 12 pack"
+    },
+    {
+     "item": "A microphone (the voiceover mic kit above works well)",
+     "price": "price varies",
+     "store": "any electronics store"
+    }
+   ],
+   "kit_note": "Foam panels reduce echo but don't block outside noise, so record when your home is quietest. A closet lined with clothes plus a few panels is a common beginner booth.",
+   "charge_fallback": "Audiobook narration is usually priced per finished hour (each hour of the final audiobook), not per hour of work, and recording, editing and fixing mistakes take several hours for every finished hour. Many audiobook platforms show the rate the author is offering on each title, so compare those, and remember that some deals pay a share of royalties instead of a fee up front.",
+   "first_customers": [
+    "Record a 2- to 3-minute sample from a public-domain book in your best genre and post it on your profile.",
+    "Audition for short titles first; a finished short book gives you a real credit to show.",
+    "Offer to narrate an online course lesson or a long blog post for a creator you follow, in exchange for a review."
+   ],
+   "watch_out": "read any royalty-share deal carefully before you agree; you may get paid only if the book sells. Take breaks and drink water, since long sessions strain your voice. Only narrate books you have written permission to record."
+  },
+  {
+   "name": "Podcast Launches",
+   "price": "Free",
+   "skill": "Moderate",
+   "first_job": "Setting up a new podcast for a local business or nonprofit",
+   "what": "You help people who want a podcast but don't know where to start: you set up free hosting, upload the trailer and first episodes, write the show description and get the show listed on the main podcast apps. Some clients then keep you on to edit and publish each episode.",
+   "who": "you're organized, comfortable with tech, and like helping someone get a project off the ground.",
+   "kit": [
+    {
+     "item": "Spotify for Creators free podcast hosting",
+     "price": "Free",
+     "store": "Spotify",
+     "url": "https://creators.spotify.com/features/podcast"
+    },
+    {
+     "item": "Canva free plan for podcast cover art",
+     "price": "Free",
+     "store": "Canva",
+     "url": "https://www.canva.com"
+    }
+   ],
+   "kit_note": "Spotify for Creators says you can \"host for free, distribute everywhere.\" Set up the hosting account in the client's name and email, not yours, so they always own their show.",
+   "charge_fallback": "We didn't find a reliable national price guide for podcast setup. A flat launch package, such as hosting setup, cover art, a trailer and the first three episodes published, is easiest for clients to understand. Check what freelancers on the sites you'd use charge for a similar package, and price below them while you build reviews.",
+   "first_customers": [
+    "Help a friend or local group launch their show at a discount, and use it as your first example.",
+    "Offer launches to local businesses, churches and nonprofits that already make videos or newsletters.",
+    "Pair launches with podcast editing so new clients can keep you on month to month."
+   ],
+   "watch_out": "never promise downloads, listeners or sponsorship money; nobody can guarantee them. Make sure the client owns the show's name, artwork and accounts, and only use cover images and music they have the rights to."
+  }
+ ],
+ "getting_started": [
+  "**Check local rules.** Search \"[your city] business license\" to see whether you need one for a home-based service. Rules vary by city and state, even for online work.",
+  "**Pick one idea.** Start with the one that fits your strengths, like voiceovers if you have a great voice or transcription if you type fast, and add a second later.",
+  "**Make samples first.** A short demo, a before-and-after edit or a sample transcript sells your work better than any description.",
+  "**Put it in writing.** Before each job, send the client what you'll deliver, the price, the deadline, how many changes are included and where the recording will be used.",
+  "**Track every dollar.** Keep receipts for gear and software; side income is taxable, so set some aside."
+ ],
+ "tip": "Record a **60-second demo of your voice** and pin it to the top of your profile.",
+ "faq": [
+  {
+   "q": "Which of these is cheapest to start?",
+   "a": "Podcast editing and podcast launches are free to start with Audacity and Spotify for Creators. Transcription is next at about $15 for a pair of Sony on-ear headphones."
+  },
+  {
+   "q": "Do I need a business license?",
+   "a": "It depends on your city and state. Many places require a general business license for paid services, even part-time ones from home or online. Check your city's website or call the clerk's office before you start."
+  },
+  {
+   "q": "How much can I make?",
+   "a": "We don't promise earnings. Where we show prices, they're what customers pay professionals, from a published cost guide. As a beginner, expect to charge less until you have samples and reviews."
+  },
+  {
+   "q": "Can I combine a few of these?",
+   "a": "Yes. Podcast launches, podcast editing and transcription suit the same clients, and voiceovers and phone greetings use the same mic setup and skills."
+  },
+  {
+   "q": "Can teens do these?",
+   "a": "Transcription, podcast editing and simple voiceovers can work for teens with a parent's OK. Many online platforms have minimum ages for sellers, so have a parent read the rules and set up accounts with you. Check your state's rules for working minors."
+  }
+ ],
+ "sources": [
+  {
+   "label": "FIFINE T669 Pro USB mic kit with boom arm, $39.99, Walmart #20101418906",
+   "url": "https://www.walmart.com/ip/20101418906"
+  },
+  {
+   "label": "Nady pop filter, $25.76, Walmart #12457594",
+   "url": "https://www.walmart.com/ip/12457594"
+  },
+  {
+   "label": "Audacity: \"Audacity has always been and will always remain free for everyone\"",
+   "url": "https://www.audacityteam.org"
+  },
+  {
+   "label": "Sony MDR-ZX110 on-ear headphones, $14.88, Walmart #39443659",
+   "url": "https://www.walmart.com/ip/39443659"
+  },
+  {
+   "label": "Bookishbunny 12-pack acoustic foam panels, $15.99, Walmart #512943907",
+   "url": "https://www.walmart.com/ip/512943907"
+  },
+  {
+   "label": "Spotify for Creators: \"Host for free, distribute everywhere\"",
+   "url": "https://creators.spotify.com/features/podcast"
+  },
+  {
+   "label": "Thumbtack: Transcription rates",
+   "url": "https://www.thumbtack.com/p/transcription-rates"
+  }
+ ]
+}
