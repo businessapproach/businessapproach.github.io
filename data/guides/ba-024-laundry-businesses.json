@@ -1,0 +1,270 @@
+{
+ "slug": "ba-024-laundry-businesses",
+ "post_id": 24,
+ "title": "6 laundry businesses to start under $35",
+ "description": "Six legit laundry businesses you can start for under $35, with checked starter prices, what customers pay, and how to land your first 3 customers.",
+ "category": "service",
+ "published": "2026-12-04",
+ "checked_on": "2026-11-22",
+ "image": "ba-024-laundry-businesses.jpg",
+ "image_alt": "Infographic: 6 laundry businesses to start under $35: wash and fold ~$10, ironing service ~$34, laundry pickup ~$5, curtain steaming ~$29, stain rescue ~$9, sweater depilling ~$11.",
+ "fb_post": "https://www.facebook.com/122191040042969717/posts/122194513472969717",
+ "ig_post": "https://www.instagram.com/p/DgdLQFKFSYE/",
+ "intro": [
+  "Holiday guests, busy work weeks and new babies all mean the same thing: piles of laundry nobody has time for. Laundry is one of the few services almost every household needs every single week, and you can start most of these ideas with a washer, a dryer and one inexpensive tool. The cheapest idea on this list starts with a pop-up hamper of about $5, and the most expensive is a steam iron of about $34.",
+  "Below are the six ideas from our post, with the exact item we priced, what customers pay where we found a reliable published price, and the simplest way to land your first three customers. Where no reliable price guide exists, we show you how to check real prices instead of guessing. This is steady, honest work, not a get-rich-quick plan; good care and reliable pickup times are what keep clients coming back."
+ ],
+ "ideas": [
+  {
+   "name": "Wash & Fold",
+   "price": "~$10",
+   "skill": "Easy",
+   "first_job": "A weekly load for a busy neighbor or a family with a new baby",
+   "what": "Clients drop off (or you collect) a bag of dirty laundry, and you wash, dry and neatly fold it, then return it ready to put away. Most laundry services charge by the pound, so you weigh each bag before you start and the price is clear for both of you.",
+   "who": "you're careful with other people's things, follow care labels, and actually find folding relaxing.",
+   "kit": [
+    {
+     "item": "Travel Inspira digital hanging scale (110 lb) to price loads by the pound",
+     "price": "~$10",
+     "store": "Walmart",
+     "url": "https://www.walmart.com/ip/1365652624",
+     "amazon": "digital hanging luggage scale"
+    },
+    {
+     "item": "Detergent, and your own washer and dryer (or a nearby laundromat)",
+     "price": "price varies",
+     "store": "any store"
+    }
+   ],
+   "kit_note": "Weigh each bag in front of the client, or send a photo of the reading, so there's never a question about the price. Ask about allergies and detergent preferences before the first wash.",
+   "charge": {
+    "text": "HomeGuide's laundry service cost guide puts wash and fold only at **$1.00 to $2.00 per pound**, or about **$20 to $40 per load** (based on 15 to 30 lb loads).",
+    "source": "HomeGuide",
+    "url": "https://homeguide.com/costs/laundry-service-cost"
+   },
+   "first_customers": [
+    "Offer your first wash and fold at a discount to a busy neighbor, a new parent or an older relative, and ask for an honest review.",
+    "Post a clear price per pound and your turnaround time (for example, back in 48 hours) in local neighborhood groups and on Nextdoor.",
+    "Leave a simple flyer at nearby apartment buildings that don't have laundry in each unit, if the building allows it."
+   ],
+   "watch_out": "keep each client's laundry in its own bag from start to finish, and never mix loads. Follow care labels, and ask before washing anything marked dry clean only. Check your city's rules on running a business from home, and your lease if you rent."
+  },
+  {
+   "name": "Ironing Service",
+   "price": "~$34",
+   "skill": "Easy–moderate",
+   "first_job": "Pressing a week of work shirts for someone who hates ironing",
+   "what": "You press shirts, trousers, dresses and table linens so they're crisp and ready to wear or use. Many clients want the same thing every week, like five work shirts on hangers, which makes it easy to plan your time.",
+   "who": "you have a steady hand, you're patient, and you take pride in a sharp collar and a clean crease.",
+   "kit": [
+    {
+     "item": "BLACK+DECKER RRK150 steam iron with auto shutoff",
+     "price": "~$34",
+     "store": "Walmart",
+     "url": "https://www.walmart.com/ip/16816451",
+     "amazon": "steam iron with auto shutoff"
+    },
+    {
+     "item": "Ironing board and hangers",
+     "price": "price varies",
+     "store": "any store"
+    }
+   ],
+   "kit_note": "Test the heat on a hidden seam first, and use a pressing cloth on dark fabrics so they don't go shiny. The auto shutoff matters when you're working for hours.",
+   "charge_fallback": "We didn't find a reliable national cost guide for ironing in the US. Call or check the websites of two or three local dry cleaners and laundry services to see what they charge to press a shirt, and set a simple per-item price list (shirts, trousers, dresses) near theirs. As a beginner, start a little lower until you have reviews.",
+   "first_customers": [
+    "Offer to press a week of work shirts for a friend or coworker, and ask them to tell their office about you.",
+    "Offer a weekly pickup and return on hangers, so clients don't have to think about it.",
+    "Ask local event planners or small restaurants whether they need tablecloths and napkins pressed before events."
+   ],
+   "watch_out": "irons cause burns and fires, so never leave a hot iron unattended, keep the cord out of reach of kids and pets, and unplug it when you're done. Ask before pressing delicate fabrics like silk, and agree on what happens if an item is damaged before you start."
+  },
+  {
+   "name": "Laundry Pickup",
+   "price": "~$5",
+   "skill": "Easy",
+   "first_job": "A weekly pickup for a working couple in your neighborhood",
+   "what": "You collect dirty laundry from clients' doors, wash and fold it, and drop it back off clean, usually on the same day each week. Clients pay for the convenience of never visiting a laundromat, and a regular route is easy to plan.",
+   "who": "you're reliable, you have a car or live in a walkable area, and you like having a set routine.",
+   "kit": [
+    {
+     "item": "Mainstays pop-up laundry hamper to leave with each client",
+     "price": "~$5",
+     "store": "Walmart",
+     "url": "https://www.walmart.com/ip/136878840",
+     "amazon": "pop-up laundry hamper"
+    },
+    {
+     "item": "Laundry bags and labels to keep each client's items separate",
+     "price": "price varies",
+     "store": "any store"
+    }
+   ],
+   "kit_note": "Label each client's hamper and bag with their name, and keep a simple list of pickup and drop-off times so nobody waits at the door.",
+   "charge": {
+    "text": "HomeGuide's laundry service cost guide puts wash and fold with pickup and delivery at **$1.50 to $2.50 per pound**, or about **$35 to $50 per load** (based on 15 to 30 lb loads). It lists weekly service for one person at about **$35 to $45 per week**.",
+    "source": "HomeGuide",
+    "url": "https://homeguide.com/costs/laundry-service-cost"
+   },
+   "first_customers": [
+    "Start with three or four households close together so your pickup route stays short.",
+    "Offer a weekly plan with a set pickup day, as our post's pro tip says, so the same clients use you every week.",
+    "Ask your first clients to share your number with neighbors in their building or street."
+   ],
+   "watch_out": "count or photograph special items (like work uniforms or a favorite sweater) at pickup so nothing goes missing. Agree in writing what happens if something is lost or damaged. Check with your car insurer if you'll use your car for business, and check local business license rules."
+  },
+  {
+   "name": "Curtain Steaming",
+   "price": "~$29",
+   "skill": "Easy",
+   "first_job": "Freshening up living room curtains before a family's holiday party",
+   "what": "You visit homes and steam curtains and drapes while they're still hanging, smoothing out wrinkles and freshening the fabric without taking them down. It's a quick add-on before holidays, parties, house showings or after a move, when new curtains come out of the package full of creases.",
+   "who": "you don't mind working on your feet, you're careful in other people's homes, and you like quick, visible results.",
+   "kit": [
+    {
+     "item": "Conair handheld garment steamer",
+     "price": "~$29",
+     "store": "Walmart",
+     "url": "https://www.walmart.com/ip/12774362248",
+     "amazon": "handheld garment steamer"
+    },
+    {
+     "item": "Distilled water and a sturdy step stool",
+     "price": "price varies",
+     "store": "any store"
+    }
+   ],
+   "kit_note": "Check each curtain's care label and steam a hidden spot first, since some fabrics can water-spot. Steaming smooths and freshens fabric, but it is not the same as a full professional cleaning, so tell clients that up front.",
+   "charge_fallback": "We didn't find a reliable national cost guide for steaming curtains in place. For context, Fixr's drapery cleaning guide (updated Aug 29, 2025) says professional curtain cleaning costs **$120 to $300, with an average of $180**. That's for full cleaning, which is more work than steaming, so check what local cleaners and handymen in your area charge for steaming and price per window or per panel below a full cleaning.",
+   "first_customers": [
+    "Steam a friend's curtains for free and take before-and-after photos (with their permission) to share in local groups.",
+    "Offer a pre-holiday or pre-party special to neighbors who are hosting this season.",
+    "Ask local real estate agents if sellers need curtains freshened before listing photos and showings."
+   ],
+   "watch_out": "steam and hot water can burn, so point the steamer away from people and pets and let it cool before you pack it away. Use a sturdy step stool, never a chair, and don't stretch to reach high rods. Some fabrics, like silk or velvet, may need a professional cleaner instead."
+  },
+  {
+   "name": "Stain Rescue",
+   "price": "~$9",
+   "skill": "Easy–moderate",
+   "first_job": "Treating holiday dinner stains on a friend's tablecloth",
+   "what": "You treat stubborn stains on clothes, tablecloths and kids' clothes, like food, grass, makeup and sweat stains, before washing. It works as a stand-alone service or as an add-on to wash and fold, and it's especially useful after holidays and parties.",
+   "who": "you're patient, you like solving small puzzles, and you read care labels before you start.",
+   "kit": [
+    {
+     "item": "OxiClean Free versatile stain remover, 3 lb tub",
+     "price": "~$9",
+     "store": "Walmart",
+     "url": "https://www.walmart.com/ip/19406202",
+     "amazon": "OxiClean versatile stain remover"
+    },
+    {
+     "item": "A soft brush and clean white cloths",
+     "price": "price varies",
+     "store": "any store"
+    }
+   ],
+   "kit_note": "Follow the directions on the tub, test on a hidden spot first, and don't use it on wool, silk or leather. Be honest with clients: some stains can be lightened but not fully removed.",
+   "charge": {
+    "text": "HomeGuide's laundry service cost guide says removing a stain costs **$2 to $3 per item** for spot treatments, or **$5 to $6 per load** for adding a general stain remover to the whole load. Heavily soiled or stained garments can cost **up to $0.50 per pound or $1 per load** extra.",
+    "source": "HomeGuide",
+    "url": "https://homeguide.com/costs/laundry-service-cost"
+   },
+   "first_customers": [
+    "Offer stain rescue as an add-on to your wash and fold clients, priced per item.",
+    "Post a before-and-after photo of a rescued item (with the owner's OK) in local parent groups after a holiday or school event.",
+    "Offer a post-party special to friends who just hosted a big dinner."
+   ],
+   "watch_out": "never mix cleaning products, especially anything with bleach or ammonia, as that can make dangerous fumes. Wear gloves, work in a well-ventilated space and keep products away from kids and pets. Never promise a stain will come out; say you'll do your best and agree on a price either way."
+  },
+  {
+   "name": "Sweater Depilling",
+   "price": "~$11",
+   "skill": "Easy",
+   "first_job": "De-fuzzing a few favorite sweaters for a friend",
+   "what": "You remove the little fuzz balls (pills) that build up on sweaters, coats, blankets and couch throws, so they look close to new again. It's quick, satisfying work that's in demand in cold months, when people pull winter sweaters out of storage.",
+   "who": "you're patient, gentle with fabric, and enjoy small jobs with a big visible difference.",
+   "kit": [
+    {
+     "item": "Sentryse rechargeable fabric shaver",
+     "price": "~$11",
+     "store": "Walmart",
+     "url": "https://www.walmart.com/ip/5715051549",
+     "amazon": "rechargeable fabric shaver"
+    }
+   ],
+   "kit_note": "Lay each item flat on a table, hold the fabric smooth and use light, even strokes. Empty the lint chamber often, and keep the shaver charged before each job.",
+   "charge_fallback": "We didn't find a reliable national cost guide for sweater depilling. Some dry cleaners list depilling as an add-on, so check the price lists of two or three cleaners near you and set a simple per-item price (sweater, coat, blanket) near or below theirs while you build reviews.",
+   "first_customers": [
+    "De-pill two or three sweaters for a friend for free and post the before-and-after photos (with their permission).",
+    "Add depilling as a low-cost add-on to your wash and fold or pickup clients in the colder months.",
+    "Offer a winter closet refresh: depill a set number of sweaters for one simple price."
+   ],
+   "watch_out": "pressing too hard or going over the same spot can cut holes in thin knits, so test on a hidden area first and ask before working on cashmere or vintage pieces. Agree in advance what happens if an item is damaged."
+  }
+ ],
+ "getting_started": [
+  "**Check local rules.** Search \"[your city] business license\" to see whether you need one for a home-based laundry service. Rules vary by city and state, and renters should check their lease too.",
+  "**Pick one idea.** Start with wash and fold or laundry pickup for steady weekly work, and add stain rescue, ironing or depilling as add-ons later.",
+  "**Put it in writing.** Before the first job, send the client your price per pound or per item, turnaround time, pickup day and what happens if something is lost or damaged.",
+  "**Keep loads separate.** Label every bag and hamper with the client's name so items never get mixed up.",
+  "**Track every dollar.** Keep receipts for detergent, supplies and gas; side income is taxable, so set some aside."
+ ],
+ "tip": "Sell a **weekly pickup plan** so the same clients pay you every single week.",
+ "faq": [
+  {
+   "q": "Which of these is cheapest to start?",
+   "a": "Laundry pickup is cheapest at about $5 for a pop-up hamper to leave with each client. Stain rescue is next at about $9 for a 3 lb tub of OxiClean stain remover."
+  },
+  {
+   "q": "Do I need a business license?",
+   "a": "It depends on your city and state. Many places require a general business license for paid services, even part-time ones run from home. Check your city's website or call the clerk's office before you start, and check your lease if you rent."
+  },
+  {
+   "q": "How much can I make?",
+   "a": "We don't promise earnings. Where we show prices, they're what customers pay professional laundry services, from published cost guides. As a beginner, expect to charge less until you have reviews and regular clients."
+  },
+  {
+   "q": "Can I combine a few of these?",
+   "a": "Yes. Wash and fold, laundry pickup and stain rescue fit together naturally, and ironing and sweater depilling make easy add-ons for the same weekly clients."
+  },
+  {
+   "q": "Can teens do these?",
+   "a": "Wash and fold, sweater depilling and laundry pickup for neighbors can work for teens with a parent's OK. Ironing and steaming involve heat, so they need extra care. Check your state's rules for working minors."
+  }
+ ],
+ "sources": [
+  {
+   "label": "Travel Inspira digital hanging luggage scale (110 lb), $10.00, Walmart #1365652624",
+   "url": "https://www.walmart.com/ip/1365652624"
+  },
+  {
+   "label": "BLACK+DECKER RRK150 steam iron, $33.88, Walmart #16816451",
+   "url": "https://www.walmart.com/ip/16816451"
+  },
+  {
+   "label": "Mainstays pop-up laundry hamper, $4.62, Walmart #136878840",
+   "url": "https://www.walmart.com/ip/136878840"
+  },
+  {
+   "label": "Conair garment steamer, $28.62, Walmart #12774362248",
+   "url": "https://www.walmart.com/ip/12774362248"
+  },
+  {
+   "label": "OxiClean Free versatile stain remover 3 lb, $9.38, Walmart #19406202",
+   "url": "https://www.walmart.com/ip/19406202"
+  },
+  {
+   "label": "Sentryse rechargeable fabric shaver, $10.99, Walmart #5715051549",
+   "url": "https://www.walmart.com/ip/5715051549"
+  },
+  {
+   "label": "HomeGuide: How much does laundry service cost?",
+   "url": "https://homeguide.com/costs/laundry-service-cost"
+  },
+  {
+   "label": "Fixr: How much does it cost to hire a drapery cleaning service? (updated Aug 29, 2025)",
+   "url": "https://www.fixr.com/costs/drape-cleaning"
+  }
+ ]
+}
