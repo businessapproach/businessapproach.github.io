@@ -1,0 +1,247 @@
+{
+ "slug": "ba-026-local-shop-services",
+ "post_id": 26,
+ "title": "6 local-shop services to start under $20",
+ "description": "Six legit services you can sell to local shops for under $20, with checked free tools, what customers pay pros, and how to land your first 3 clients.",
+ "category": "digital",
+ "published": "2026-12-06",
+ "checked_on": "2026-11-29",
+ "image": "ba-026-local-shop-services.jpg",
+ "image_alt": "Infographic: 6 local-shop services to start under $20: Google profiles free, shop websites free, QR review signs ~$15, online booking free, email newsletters free, post scheduling free.",
+ "fb_post": "https://www.facebook.com/122191040042969717/posts/122194800392969717",
+ "ig_post": "https://www.instagram.com/p/DgiUzSRjTv3/",
+ "intro": [
+  "Plenty of small shops, salons and cafes in your town have a Google listing with the wrong hours, no website, no easy way to book and a social media page nobody has touched in months. The owners know it matters; they just don't have the time. If you're comfortable online, you can fix those things for them using free tools. Five of the six ideas below cost nothing to start, and the only one with a real cost is QR review signs, at about $15 for a 3-pack of sign holders.",
+  "Below are the six ideas from our post, with the exact free plan or product we checked, what customers pay professionals where we found a reliable published price, and the simplest way to land your first three clients. Where no reliable price guide exists, we show you how to check real prices instead of guessing. Start with one shop you already visit, do a great job, and let that owner tell the shop next door."
+ ],
+ "ideas": [
+  {
+   "name": "Google Profiles",
+   "price": "Free",
+   "skill": "Easy",
+   "first_job": "Fixing the hours, photos and description on a favorite shop's Google listing",
+   "what": "You help a shop claim or update its free Google Business Profile, the listing that shows up in Google Search and Maps. That means correct hours (including holiday hours), a clear description, good photos, the right category and a link to the website or booking page.",
+   "who": "you're detail-minded, you take decent phone photos, and you like making things look tidy and correct.",
+   "kit": [
+    {
+     "item": "Google Business Profile (one free profile per shop)",
+     "price": "Free",
+     "store": "Google",
+     "url": "https://business.google.com/en-all/business-profile/"
+    },
+    {
+     "item": "Your phone's camera for storefront and product photos",
+     "price": "Free",
+     "store": "already on your phone"
+    }
+   ],
+   "kit_note": "The owner should own the profile. Ask them to add you as a manager from their account instead of giving you their Google password.",
+   "charge_fallback": "We didn't find a reliable national cost guide for setting up a Google Business Profile. Google says creating the profile is free, so you're charging for your time and know-how. Check what local marketing freelancers in your area charge for a one-time setup or cleanup, and offer a simple flat price below that until you have reviews.",
+   "first_customers": [
+    "Search Google Maps for shops near you and note the ones with missing hours, no photos or an old description.",
+    "Walk in with the listing open on your phone, show the owner exactly what's wrong, and offer to fix it for a flat price.",
+    "After each job, ask the owner to tell one nearby business owner and to let you show the before-and-after."
+   ],
+   "watch_out": "never post fake reviews or offer customers anything in exchange for reviews; that breaks Google's rules and can get the listing suspended. Don't promise a top spot on Google Maps; nobody can guarantee rankings."
+  },
+  {
+   "name": "Shop Websites",
+   "price": "Free",
+   "skill": "Easy–moderate",
+   "first_job": "A simple one-page site with hours, location, menu or services and a contact button",
+   "what": "You build a simple website for a shop that doesn't have one, or replace an outdated one: who they are, what they sell, hours, location and how to contact or order. Square's free plan includes a site builder, and many shops already use Square for payments.",
+   "who": "you like design and writing, you're patient with small details, and you can explain things in plain English.",
+   "kit": [
+    {
+     "item": "Square Online Free plan with website builder ($0 a month)",
+     "price": "Free",
+     "store": "Square",
+     "url": "https://squareup.com/us/en/online-store/plans"
+    }
+   ],
+   "kit_note": "Set the site up in the owner's own Square account so they control it. A custom domain name is optional and costs extra; the free plan works without one.",
+   "charge": {
+    "text": "Thumbtack says that **on average, a website developer costs $1,057**, but prices typically range from **$614 to $1,817**. Its national hourly rate for web developers is **$50 per hour**, with a low end of **$25** and a high end of **$85**. A simple starter site from a beginner should cost well under that.",
+    "source": "Thumbtack",
+    "url": "https://www.thumbtack.com/p/website-development-prices"
+   },
+   "first_customers": [
+    "Build a free sample site for a shop you love (with the owner's OK), then use it as your portfolio.",
+    "Look for shops whose only online presence is an old Facebook page, and show them a mock-up of their homepage on your phone.",
+    "Offer a simple package: a one-page site plus one round of updates in the first month."
+   ],
+   "watch_out": "only use photos and logos the owner gives you or that you have the rights to use. Put in writing what's included and who pays for any paid upgrades, like a domain name or a paid plan."
+  },
+  {
+   "name": "QR Review Signs",
+   "price": "~$15",
+   "skill": "Easy",
+   "first_job": "A countertop sign that sends happy customers to the shop's Google review page",
+   "what": "You make a simple printed sign with a QR code that opens the shop's Google review page, then set it in a clear acrylic holder by the register. Happy customers scan it and leave a review on the spot. It's quick to make and pairs perfectly with a Google profile cleanup.",
+   "who": "you like simple design projects and want something you can finish and hand over in a day.",
+   "kit": [
+    {
+     "item": "MaxGear 8.5x11 clear acrylic sign holder, 3-pack",
+     "price": "~$15",
+     "store": "Walmart",
+     "url": "https://www.walmart.com/ip/5125877189",
+     "amazon": "acrylic sign holder 8.5x11"
+    },
+    {
+     "item": "The shop's review link from its Google Business Profile",
+     "price": "Free",
+     "store": "Google",
+     "url": "https://business.google.com/en-all/business-profile/"
+    }
+   ],
+   "kit_note": "Scan every printed QR code with two different phones before you hand it over. Printing costs vary; most shops can print on their own printer, or you can print at a local copy shop.",
+   "charge_fallback": "We didn't find a reliable national cost guide for QR review signs. Most shops will see this as a small add-on, so a flat price per sign (or per 3-pack) is simplest. Price it to cover the holders and printing plus a little for your time, and offer it free or discounted with a Google profile cleanup.",
+   "first_customers": [
+    "Offer a review sign to every shop you help with its Google profile; it's an easy yes.",
+    "Make one for a shop you already know, and ask the owner whether you can mention them as an example.",
+    "Show owners a sample sign in person; it's much easier to sell when they can hold it."
+   ],
+   "watch_out": "the sign should just ask for honest reviews. Don't add wording like \"leave us 5 stars\" or offer discounts for reviews, which can break review-site rules. Make sure the QR code goes to the shop's real review page, not a look-alike link."
+  },
+  {
+   "name": "Online Booking",
+   "price": "Free",
+   "skill": "Easy",
+   "first_job": "Setting up online booking for a local barber, stylist or nail salon",
+   "what": "You set up free online booking for appointment-based shops like salons, barbers, pet groomers and repair shops: services, prices, staff hours and reminders. Then you add the booking link to their Google profile, website and social pages, and show the owner how to manage it.",
+   "who": "you're organized, you like setting up systems, and you're good at explaining new tools to people who are busy.",
+   "kit": [
+    {
+     "item": "Square Appointments Free plan ($0 a month)",
+     "price": "Free",
+     "store": "Square",
+     "url": "https://squareup.com/us/en/appointments/pricing"
+    }
+   ],
+   "kit_note": "Set it up under the owner's account, and walk them through taking a test booking before you leave. Square's card processing fees still apply when customers pay through it.",
+   "charge_fallback": "We didn't find a reliable national cost guide for setting up online booking. It's usually a one-time setup job, so a flat fee works best. Check what local freelancers and virtual assistants in your area charge for a few hours of setup work, and price your package to match until you have reviews.",
+   "first_customers": [
+    "Call or visit salons and barbers that only take bookings by phone or direct message, and offer to set up online booking for them.",
+    "Do your first setup for a stylist or groomer you already use, at a discount, in exchange for a testimonial.",
+    "Add a small monthly option for updating services and hours, so owners can keep you on after setup."
+   ],
+   "watch_out": "you'll see customer names and phone numbers, so keep them private and don't download or reuse them. Don't change the shop's prices or policies without the owner's written OK."
+  },
+  {
+   "name": "Email Newsletters",
+   "price": "Free",
+   "skill": "Easy–moderate",
+   "first_job": "A monthly newsletter for a local bakery or boutique",
+   "what": "You write and send a short, regular email for a shop: new products, holiday hours, events and offers. You set up a sign-up form for the website or a QR code by the register, design a simple template and send on a schedule the owner approves.",
+   "who": "you write clearly and warmly, you can stick to a schedule, and you enjoy telling a shop's story.",
+   "kit": [
+    {
+     "item": "MailerLite Free plan (up to 250 subscribers)",
+     "price": "Free",
+     "store": "MailerLite",
+     "url": "https://www.mailerlite.com/pricing"
+    }
+   ],
+   "kit_note": "Set up the account in the shop's name. Once the list grows past the free plan's limit, the shop will need a paid plan, so tell the owner up front.",
+   "charge_fallback": "We didn't find a reliable national cost guide for writing a small shop's newsletter. Most beginners charge a flat price per newsletter or a monthly fee for a set number of emails. Check what local freelance writers and marketers in your area charge, and price below them until you have samples and reviews.",
+   "first_customers": [
+    "Ask shops you visit whether they collect customer emails; many have a list they never use.",
+    "Write a free sample newsletter for one shop, using its real news, and show the owner what it would look like.",
+    "Offer a 3-month starter package so owners can see results before committing longer."
+   ],
+   "watch_out": "only email people who signed up, and include the shop's address and an unsubscribe link in every email; that's required by U.S. law (the CAN-SPAM Act). Never buy email lists."
+  },
+  {
+   "name": "Post Scheduling",
+   "price": "Free",
+   "skill": "Easy–moderate",
+   "first_job": "A month of scheduled posts for a cafe's Facebook and Instagram",
+   "what": "You plan and schedule a shop's social media posts in advance: new arrivals, behind-the-scenes photos, holiday hours and events. Using a free scheduler, you can load up a week or a month at a time so the shop stays active even when the owner is busy.",
+   "who": "you already enjoy social media, you have a good eye for photos, and you can stay consistent.",
+   "kit": [
+    {
+     "item": "Buffer Free plan (up to 3 social channels)",
+     "price": "Free",
+     "store": "Buffer",
+     "url": "https://buffer.com/pricing"
+    }
+   ],
+   "kit_note": "Ask the owner to add you as a page role or team member on each account instead of sharing passwords.",
+   "charge": {
+    "text": "Thumbtack puts the national average cost for social media marketing services at **$50 to $100 per hour**, and monthly packages from **$399 to over $5,000 a month**. Freelancers with **0–3 years' experience** charge about **$15 to $50 per hour**.",
+    "source": "Thumbtack",
+    "url": "https://www.thumbtack.com/p/social-media-marketing-prices"
+   },
+   "first_customers": [
+    "Find local shops whose last post was weeks or months ago; they already know they need help.",
+    "Make a sample week of posts for one shop and show the owner how it would look on their page.",
+    "Offer your first client a discount in exchange for a testimonial and permission to share the results."
+   ],
+   "watch_out": "never promise followers, likes or sales; nobody can guarantee them. Get the owner's OK on what you'll post, and only use photos the shop owns or you have the rights to use."
+  }
+ ],
+ "getting_started": [
+  "**Check local rules.** Search \"[your city] business license\" to see whether you need one for a home-based service business. Rules vary by city and state, even for online work.",
+  "**Pick one idea.** Google profile cleanups and review signs are the easiest first offer; add websites, booking, newsletters or scheduling once you have a few happy clients.",
+  "**Keep the owner in control.** Set up every account in the shop's name and ask to be added as a manager, so the owner never has to share passwords.",
+  "**Put it in writing.** Before each job, send a short summary of what's included, the price, the deadline and who pays for any paid upgrades.",
+  "**Track every dollar.** Side income is taxable, so keep a simple record of what you earn and spend, and set some aside."
+ ],
+ "tip": "Walk in with the shop's **Google listing already fixed on your phone**. Show it, then quote.",
+ "faq": [
+  {
+   "q": "Which of these is cheapest to start?",
+   "a": "Five of the six are free to start using free plans from Google, Square, MailerLite and Buffer. QR review signs cost about $15 for a 3-pack of clear acrylic sign holders, plus printing."
+  },
+  {
+   "q": "Do I need a business license?",
+   "a": "It depends on your city and state. Many places require a general business license for paid services, even online or part-time. Check your city's website or call the clerk's office before you start."
+  },
+  {
+   "q": "How much can I make?",
+   "a": "We don't promise earnings. Where we show prices, they're what customers pay professionals on Thumbtack, from its published cost guides. As a beginner, expect to charge less until you have reviews and examples of your work."
+  },
+  {
+   "q": "Can I combine a few of these?",
+   "a": "Yes. A Google profile cleanup, a review sign and online booking make a natural bundle, and newsletters and post scheduling go well together as a monthly service for the same shop."
+  },
+  {
+   "q": "Do I need to be a tech expert?",
+   "a": "No. Every tool on this list is built for small business owners with no technical background. Practice on a sample account first, and only offer what you can already do confidently."
+  }
+ ],
+ "sources": [
+  {
+   "label": "Google Business Profile: creating a profile and listing your business on Google is free",
+   "url": "https://business.google.com/en-all/business-profile/"
+  },
+  {
+   "label": "Square Online plans: Free plan, $0 a month, with website builder",
+   "url": "https://squareup.com/us/en/online-store/plans"
+  },
+  {
+   "label": "MaxGear 8.5x11 acrylic sign holder 3-pack, $14.99, Walmart #5125877189",
+   "url": "https://www.walmart.com/ip/5125877189"
+  },
+  {
+   "label": "Square Appointments pricing: Free plan, $0 a month",
+   "url": "https://squareup.com/us/en/appointments/pricing"
+  },
+  {
+   "label": "MailerLite pricing: Free plan, up to 250 subscribers",
+   "url": "https://www.mailerlite.com/pricing"
+  },
+  {
+   "label": "Buffer pricing: Free plan, up to 3 channels",
+   "url": "https://buffer.com/pricing"
+  },
+  {
+   "label": "Thumbtack: Website developer cost",
+   "url": "https://www.thumbtack.com/p/website-development-prices"
+  },
+  {
+   "label": "Thumbtack: Social media marketing prices",
+   "url": "https://www.thumbtack.com/p/social-media-marketing-prices"
+  }
+ ]
+}
